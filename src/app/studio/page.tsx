@@ -78,7 +78,7 @@ export default function StudioPage() {
     <main className="min-h-screen bg-[#090b0e] text-[#f4f5f2]">
       <header className="sticky top-0 z-30 border-b border-white/10 bg-[#090b0e]/90 backdrop-blur-xl">
         <div className="mx-auto flex max-w-[1400px] items-center justify-between px-5 py-4 lg:px-10">
-          <a href="/" className="flex items-center gap-3"><span className="grid h-9 w-9 place-items-center rounded-xl bg-[#c6f36b] text-lg font-black text-black">F</span><span className="text-lg font-black tracking-[.18em]">FORGE<span className="text-[#c6f36b]">.</span></span></a>
+          <a href="/" className="flex items-center gap-3"><span className="grid h-9 w-9 place-items-center rounded-xl bg-[#c6f36b] text-lg font-black text-black">M</span><span className="text-lg font-black tracking-[.18em]">MODIX<span className="text-[#c6f36b]">.</span></span></a>
           <div className="hidden text-[10px] font-bold uppercase tracking-[.22em] text-white/35 sm:block">Creator tools <span className="mx-2 text-[#c6f36b]">/</span> Apparel studio</div>
           <a href="/" className="inline-flex items-center gap-2 rounded-full border border-white/10 px-4 py-2.5 text-xs font-semibold text-white/65 transition hover:border-white/30 hover:text-white"><ArrowLeft size={14}/> Back to marketplace</a>
         </div>

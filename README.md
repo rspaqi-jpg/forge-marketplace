@@ -1,6 +1,6 @@
-# FORGE Marketplace
+# MODIX
 
-A standalone creator-commerce marketplace prototype.
+MODIX (Modern Digital Exchange) — a creator and commerce marketplace.
 
 ## Current phase
 Frontend-only experience with local demo catalog data. No database, authentication, payments, SMS, file uploads or external account setup is required to preview the interface.
